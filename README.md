@@ -1,0 +1,305 @@
+# مكتبة blockfrost للغة APL
+
+مكتبة blockfrost للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `blockfrost`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل blockfrost
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد blockfrost
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `blockfrost`، فلازم تكون متسطبة:
+
+```
+pip install blockfrost-python
+```
+
+## الكلمات اللي بتضيفها
+
+**275 عنصراً عربياً** (الدوال: 264، الثوابت: 11).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `بلوكفروست_إعداد_ابي_ورلس` | `blockfrost.config.ApiUrls` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي` | `blockfrost.api.BlockFrostApi` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ادريس` | `blockfrost.api.BlockFrostApi.address` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ادريس_إجمالي` | `blockfrost.api.BlockFrostApi.address_total` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ادريس_ترانساكتيونس` | `blockfrost.api.BlockFrostApi.address_transactions` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ادريس_وتكسوس` | `blockfrost.api.BlockFrostApi.address_utxos` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ادريس_وتكسوس_اسيت` | `blockfrost.api.BlockFrostApi.address_utxos_asset` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ادريس_يكستينديد` | `blockfrost.api.BlockFrostApi.address_extended` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اسيت` | `blockfrost.api.BlockFrostApi.asset` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اسيت_ادريسيس` | `blockfrost.api.BlockFrostApi.asset_addresses` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اسيت_ترانساكتيونس` | `blockfrost.api.BlockFrostApi.asset_transactions` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اسيت_هيستوري` | `blockfrost.api.BlockFrostApi.asset_history` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اسيتس` | `blockfrost.api.BlockFrostApi.assets` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اسيتس_بوليسي` | `blockfrost.api.BlockFrostApi.assets_policy` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ادريسيس` | `blockfrost.api.BlockFrostApi.account_addresses` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ادريسيس_إجمالي` | `blockfrost.api.BlockFrostApi.account_addresses_total` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ادريسيس_اسيتس` | `blockfrost.api.BlockFrostApi.account_addresses_assets` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ترانساكتيونس` | `blockfrost.api.BlockFrostApi.account_transactions` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ديليجاتيونس` | `blockfrost.api.BlockFrostApi.account_delegations` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ريجيستراتيونس` | `blockfrost.api.BlockFrostApi.account_registrations` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ريواردس` | `blockfrost.api.BlockFrostApi.account_rewards` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ميرس` | `blockfrost.api.BlockFrostApi.account_mirs` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_هيستوري` | `blockfrost.api.BlockFrostApi.account_history` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_وتكسوس` | `blockfrost.api.BlockFrostApi.account_utxos` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونت_ويثدراوالس` | `blockfrost.api.BlockFrostApi.account_withdrawals` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_اكاونتس` | `blockfrost.api.BlockFrostApi.accounts` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوك` | `blockfrost.api.BlockFrostApi.block` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوك_ترانساكتيونس` | `blockfrost.api.BlockFrostApi.block_transactions` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوك_ترانساكتيونس_كبور` | `blockfrost.api.BlockFrostApi.block_transactions_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوك_سلوت` | `blockfrost.api.BlockFrostApi.block_slot` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوك_لاتيست` | `blockfrost.api.BlockFrostApi.block_latest` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوك_لاتيست_ترانساكتيونس` | `blockfrost.api.BlockFrostApi.block_latest_transactions` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوك_لاتيست_ترانساكتيونس_كبور` | `blockfrost.api.BlockFrostApi.block_latest_transactions_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوك_يبوتش_سلوت` | `blockfrost.api.BlockFrostApi.block_epoch_slot` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوكس_ادريسيس` | `blockfrost.api.BlockFrostApi.blocks_addresses` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوكس_التالي` | `blockfrost.api.BlockFrostApi.blocks_next` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بلوكس_بريفياوس` | `blockfrost.api.BlockFrostApi.blocks_previous` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بول` | `blockfrost.api.BlockFrostApi.pool` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بول_بلوكس` | `blockfrost.api.BlockFrostApi.pool_blocks` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بول_ديليجاتورس` | `blockfrost.api.BlockFrostApi.pool_delegators` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بول_ريليس` | `blockfrost.api.BlockFrostApi.pool_relays` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بول_فوتيس` | `blockfrost.api.BlockFrostApi.pool_votes` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بول_ميتاداتا` | `blockfrost.api.BlockFrostApi.pool_metadata` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بول_هيستوري` | `blockfrost.api.BlockFrostApi.pool_history` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بول_وبداتيس` | `blockfrost.api.BlockFrostApi.pool_updates` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بولس` | `blockfrost.api.BlockFrostApi.pools` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بولس_ريتيريد` | `blockfrost.api.BlockFrostApi.pools_retired` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بولس_ريتيرينج` | `blockfrost.api.BlockFrostApi.pools_retiring` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_بولس_يكستينديد` | `blockfrost.api.BlockFrostApi.pools_extended` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون` | `blockfrost.api.BlockFrostApi.transaction` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_بول_ريتيريس` | `blockfrost.api.BlockFrostApi.transaction_pool_retires` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_بول_وبداتيس` | `blockfrost.api.BlockFrostApi.transaction_pool_updates` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_ديليجاتيونس` | `blockfrost.api.BlockFrostApi.transaction_delegations` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_ريديميرس` | `blockfrost.api.BlockFrostApi.transaction_redeemers` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_ريكويريد_سيجنيرس` | `blockfrost.api.BlockFrostApi.transaction_required_signers` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_ستاكيس` | `blockfrost.api.BlockFrostApi.transaction_stakes` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_سوبميت` | `blockfrost.api.BlockFrostApi.transaction_submit` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_سوبميت_كبور` | `blockfrost.api.BlockFrostApi.transaction_submit_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_كبور` | `blockfrost.api.BlockFrostApi.transaction_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_ميتاداتا` | `blockfrost.api.BlockFrostApi.transaction_metadata` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_ميتاداتا_كبور` | `blockfrost.api.BlockFrostApi.transaction_metadata_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_ميرس` | `blockfrost.api.BlockFrostApi.transaction_mirs` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_وتكسوس` | `blockfrost.api.BlockFrostApi.transaction_utxos` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_ويثدراوالس` | `blockfrost.api.BlockFrostApi.transaction_withdrawals` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_يفالوات` | `blockfrost.api.BlockFrostApi.transaction_evaluate` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_يفالوات_كبور` | `blockfrost.api.BlockFrostApi.transaction_evaluate_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ترانساكتيون_يفالوات_وتكسوس` | `blockfrost.api.BlockFrostApi.transaction_evaluate_utxos` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال` | `blockfrost.api.BlockFrostApi.governance_proposal` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_باراميتيرس` | `blockfrost.api.BlockFrostApi.governance_proposal_parameters` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_باراميتيرس_حسب_جوف_اكتيون_يد` | `blockfrost.api.BlockFrostApi.governance_proposal_parameters_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_حسب_جوف_اكتيون_يد` | `blockfrost.api.BlockFrostApi.governance_proposal_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_فوتيس` | `blockfrost.api.BlockFrostApi.governance_proposal_votes` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_فوتيس_حسب_جوف_اكتيون_يد` | `blockfrost.api.BlockFrostApi.governance_proposal_votes_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_ميتاداتا` | `blockfrost.api.BlockFrostApi.governance_proposal_metadata` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_ميتاداتا_حسب_جوف_اكتيون_يد` | `blockfrost.api.BlockFrostApi.governance_proposal_metadata_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_ويثدراوالس` | `blockfrost.api.BlockFrostApi.governance_proposal_withdrawals` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسال_ويثدراوالس_حسب_جوف_اكتيون_يد` | `blockfrost.api.BlockFrostApi.governance_proposal_withdrawals_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_بروبوسالس` | `blockfrost.api.BlockFrostApi.governance_proposals` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_دريب` | `blockfrost.api.BlockFrostApi.governance_drep` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_دريب_ديليجاتورس` | `blockfrost.api.BlockFrostApi.governance_drep_delegators` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_دريب_فوتيس` | `blockfrost.api.BlockFrostApi.governance_drep_votes` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_دريب_ميتاداتا` | `blockfrost.api.BlockFrostApi.governance_drep_metadata` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_دريب_وبداتيس` | `blockfrost.api.BlockFrostApi.governance_drep_updates` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جوفيرنانك_دريبس` | `blockfrost.api.BlockFrostApi.governance_dreps` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_جينيسيس` | `blockfrost.api.BlockFrostApi.genesis` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_روت` | `blockfrost.api.BlockFrostApi.root` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_سكريبت` | `blockfrost.api.BlockFrostApi.script` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_سكريبت_جسون` | `blockfrost.api.BlockFrostApi.script_json` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_سكريبت_داتوم` | `blockfrost.api.BlockFrostApi.script_datum` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_سكريبت_داتوم_كبور` | `blockfrost.api.BlockFrostApi.script_datum_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_سكريبت_ريديميرس` | `blockfrost.api.BlockFrostApi.script_redeemers` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_سكريبت_كبور` | `blockfrost.api.BlockFrostApi.script_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_سكريبتس` | `blockfrost.api.BlockFrostApi.scripts` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_كلوك` | `blockfrost.api.BlockFrostApi.clock` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ميتاداتا_لابيل_جسون` | `blockfrost.api.BlockFrostApi.metadata_label_json` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ميتاداتا_لابيل_كبور` | `blockfrost.api.BlockFrostApi.metadata_label_cbor` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ميتاداتا_لابيلس` | `blockfrost.api.BlockFrostApi.metadata_labels` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ميتريكس` | `blockfrost.api.BlockFrostApi.metrics` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ميتريكس_يندبوينتس` | `blockfrost.api.BlockFrostApi.metrics_endpoints` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ميمبول` | `blockfrost.api.BlockFrostApi.mempool` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ميمبول_ادريس` | `blockfrost.api.BlockFrostApi.mempool_address` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_ميمبول_تكس` | `blockfrost.api.BlockFrostApi.mempool_tx` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_نوتلينك_ادريس` | `blockfrost.api.BlockFrostApi.nutlink_address` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_نوتلينك_ادريس_تيكير` | `blockfrost.api.BlockFrostApi.nutlink_address_ticker` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_نوتلينك_ادريس_تيكيرس` | `blockfrost.api.BlockFrostApi.nutlink_address_tickers` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_نوتلينك_تيكير` | `blockfrost.api.BlockFrostApi.nutlink_ticker` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_نيتورك` | `blockfrost.api.BlockFrostApi.network` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_نيتورك_يراس` | `blockfrost.api.BlockFrostApi.network_eras` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_هيلث` | `blockfrost.api.BlockFrostApi.health` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_وتيلس_ادريسيس_كسبوب` | `blockfrost.api.BlockFrostApi.utils_addresses_xpub` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتش` | `blockfrost.api.BlockFrostApi.epoch` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتش_بروتوكول_باراميتيرس` | `blockfrost.api.BlockFrostApi.epoch_protocol_parameters` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتش_بلوكس` | `blockfrost.api.BlockFrostApi.epoch_blocks` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتش_بول_بلوكس` | `blockfrost.api.BlockFrostApi.epoch_pool_blocks` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتش_بول_ستاكيس` | `blockfrost.api.BlockFrostApi.epoch_pool_stakes` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتش_ستاكيس` | `blockfrost.api.BlockFrostApi.epoch_stakes` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتش_لاتيست` | `blockfrost.api.BlockFrostApi.epoch_latest` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتش_لاتيست_باراميتيرس` | `blockfrost.api.BlockFrostApi.epoch_latest_parameters` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتشس_التالي` | `blockfrost.api.BlockFrostApi.epochs_next` | دالة |
+| `بلوكفروست_ابي_بلوك_فروست_ابي_يبوتشس_بريفياوس` | `blockfrost.api.BlockFrostApi.epochs_previous` | دالة |
+| `بلوكفروست_ابي_كاردانو_ادريسيس_ادريس` | `blockfrost.api.cardano.addresses.address` | دالة |
+| `بلوكفروست_ابي_كاردانو_ادريسيس_ادريس_إجمالي` | `blockfrost.api.cardano.addresses.address_total` | دالة |
+| `بلوكفروست_ابي_كاردانو_ادريسيس_ادريس_ترانساكتيونس` | `blockfrost.api.cardano.addresses.address_transactions` | دالة |
+| `بلوكفروست_ابي_كاردانو_ادريسيس_ادريس_وتكسوس` | `blockfrost.api.cardano.addresses.address_utxos` | دالة |
+| `بلوكفروست_ابي_كاردانو_ادريسيس_ادريس_وتكسوس_اسيت` | `blockfrost.api.cardano.addresses.address_utxos_asset` | دالة |
+| `بلوكفروست_ابي_كاردانو_ادريسيس_ادريس_يكستينديد` | `blockfrost.api.cardano.addresses.address_extended` | دالة |
+| `بلوكفروست_ابي_كاردانو_اسيتس_اسيت` | `blockfrost.api.cardano.assets.asset` | دالة |
+| `بلوكفروست_ابي_كاردانو_اسيتس_اسيت_ادريسيس` | `blockfrost.api.cardano.assets.asset_addresses` | دالة |
+| `بلوكفروست_ابي_كاردانو_اسيتس_اسيت_ترانساكتيونس` | `blockfrost.api.cardano.assets.asset_transactions` | دالة |
+| `بلوكفروست_ابي_كاردانو_اسيتس_اسيت_هيستوري` | `blockfrost.api.cardano.assets.asset_history` | دالة |
+| `بلوكفروست_ابي_كاردانو_اسيتس_اسيتس` | `blockfrost.api.cardano.assets.assets` | دالة |
+| `بلوكفروست_ابي_كاردانو_اسيتس_اسيتس_بوليسي` | `blockfrost.api.cardano.assets.assets_policy` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ادريسيس` | `blockfrost.api.cardano.accounts.account_addresses` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ادريسيس_إجمالي` | `blockfrost.api.cardano.accounts.account_addresses_total` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ادريسيس_اسيتس` | `blockfrost.api.cardano.accounts.account_addresses_assets` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ترانساكتيونس` | `blockfrost.api.cardano.accounts.account_transactions` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ديليجاتيونس` | `blockfrost.api.cardano.accounts.account_delegations` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ريجيستراتيونس` | `blockfrost.api.cardano.accounts.account_registrations` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ريواردس` | `blockfrost.api.cardano.accounts.account_rewards` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ميرس` | `blockfrost.api.cardano.accounts.account_mirs` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_هيستوري` | `blockfrost.api.cardano.accounts.account_history` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_وتكسوس` | `blockfrost.api.cardano.accounts.account_utxos` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونت_ويثدراوالس` | `blockfrost.api.cardano.accounts.account_withdrawals` | دالة |
+| `بلوكفروست_ابي_كاردانو_اكاونتس_اكاونتس` | `blockfrost.api.cardano.accounts.accounts` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوك` | `blockfrost.api.cardano.blocks.block` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوك_ترانساكتيونس` | `blockfrost.api.cardano.blocks.block_transactions` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوك_ترانساكتيونس_كبور` | `blockfrost.api.cardano.blocks.block_transactions_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوك_سلوت` | `blockfrost.api.cardano.blocks.block_slot` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوك_لاتيست` | `blockfrost.api.cardano.blocks.block_latest` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوك_لاتيست_ترانساكتيونس` | `blockfrost.api.cardano.blocks.block_latest_transactions` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوك_لاتيست_ترانساكتيونس_كبور` | `blockfrost.api.cardano.blocks.block_latest_transactions_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوك_يبوتش_سلوت` | `blockfrost.api.cardano.blocks.block_epoch_slot` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوكس_ادريسيس` | `blockfrost.api.cardano.blocks.blocks_addresses` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوكس_التالي` | `blockfrost.api.cardano.blocks.blocks_next` | دالة |
+| `بلوكفروست_ابي_كاردانو_بلوكس_بلوكس_بريفياوس` | `blockfrost.api.cardano.blocks.blocks_previous` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بول` | `blockfrost.api.cardano.pools.pool` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بول_بلوكس` | `blockfrost.api.cardano.pools.pool_blocks` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بول_ديليجاتورس` | `blockfrost.api.cardano.pools.pool_delegators` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بول_ريليس` | `blockfrost.api.cardano.pools.pool_relays` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بول_فوتيس` | `blockfrost.api.cardano.pools.pool_votes` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بول_ميتاداتا` | `blockfrost.api.cardano.pools.pool_metadata` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بول_هيستوري` | `blockfrost.api.cardano.pools.pool_history` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بول_وبداتيس` | `blockfrost.api.cardano.pools.pool_updates` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بولس` | `blockfrost.api.cardano.pools.pools` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بولس_ريتيريد` | `blockfrost.api.cardano.pools.pools_retired` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بولس_ريتيرينج` | `blockfrost.api.cardano.pools.pools_retiring` | دالة |
+| `بلوكفروست_ابي_كاردانو_بولس_بولس_يكستينديد` | `blockfrost.api.cardano.pools.pools_extended` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون` | `blockfrost.api.cardano.transactions.transaction` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_بول_ريتيريس` | `blockfrost.api.cardano.transactions.transaction_pool_retires` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_بول_وبداتيس` | `blockfrost.api.cardano.transactions.transaction_pool_updates` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_ديليجاتيونس` | `blockfrost.api.cardano.transactions.transaction_delegations` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_ريديميرس` | `blockfrost.api.cardano.transactions.transaction_redeemers` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_ريكويريد_سيجنيرس` | `blockfrost.api.cardano.transactions.transaction_required_signers` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_ستاكيس` | `blockfrost.api.cardano.transactions.transaction_stakes` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_سوبميت` | `blockfrost.api.cardano.transactions.transaction_submit` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_سوبميت_كبور` | `blockfrost.api.cardano.transactions.transaction_submit_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_كبور` | `blockfrost.api.cardano.transactions.transaction_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_ميتاداتا` | `blockfrost.api.cardano.transactions.transaction_metadata` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_ميتاداتا_كبور` | `blockfrost.api.cardano.transactions.transaction_metadata_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_ميرس` | `blockfrost.api.cardano.transactions.transaction_mirs` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_وتكسوس` | `blockfrost.api.cardano.transactions.transaction_utxos` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_ويثدراوالس` | `blockfrost.api.cardano.transactions.transaction_withdrawals` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_يفالوات` | `blockfrost.api.cardano.transactions.transaction_evaluate` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_يفالوات_كبور` | `blockfrost.api.cardano.transactions.transaction_evaluate_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_ترانساكتيونس_ترانساكتيون_يفالوات_وتكسوس` | `blockfrost.api.cardano.transactions.transaction_evaluate_utxos` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال` | `blockfrost.api.cardano.governance.governance_proposal` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_باراميتيرس` | `blockfrost.api.cardano.governance.governance_proposal_parameters` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_باراميتيرس_حسب_جوف_اكتيون_يد` | `blockfrost.api.cardano.governance.governance_proposal_parameters_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_حسب_جوف_اكتيون_يد` | `blockfrost.api.cardano.governance.governance_proposal_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_فوتيس` | `blockfrost.api.cardano.governance.governance_proposal_votes` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_فوتيس_حسب_جوف_اكتيون_يد` | `blockfrost.api.cardano.governance.governance_proposal_votes_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_ميتاداتا` | `blockfrost.api.cardano.governance.governance_proposal_metadata` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_ميتاداتا_حسب_جوف_اكتيون_يد` | `blockfrost.api.cardano.governance.governance_proposal_metadata_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_ويثدراوالس` | `blockfrost.api.cardano.governance.governance_proposal_withdrawals` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسال_ويثدراوالس_حسب_جوف_اكتيون_يد` | `blockfrost.api.cardano.governance.governance_proposal_withdrawals_by_gov_action_id` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_بروبوسالس` | `blockfrost.api.cardano.governance.governance_proposals` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_دريب` | `blockfrost.api.cardano.governance.governance_drep` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_دريب_ديليجاتورس` | `blockfrost.api.cardano.governance.governance_drep_delegators` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_دريب_فوتيس` | `blockfrost.api.cardano.governance.governance_drep_votes` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_دريب_ميتاداتا` | `blockfrost.api.cardano.governance.governance_drep_metadata` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_دريب_وبداتيس` | `blockfrost.api.cardano.governance.governance_drep_updates` | دالة |
+| `بلوكفروست_ابي_كاردانو_جوفيرنانك_جوفيرنانك_دريبس` | `blockfrost.api.cardano.governance.governance_dreps` | دالة |
+| `بلوكفروست_ابي_كاردانو_سكريبتس_سكريبت` | `blockfrost.api.cardano.scripts.script` | دالة |
+| `بلوكفروست_ابي_كاردانو_سكريبتس_سكريبت_جسون` | `blockfrost.api.cardano.scripts.script_json` | دالة |
+| `بلوكفروست_ابي_كاردانو_سكريبتس_سكريبت_داتوم` | `blockfrost.api.cardano.scripts.script_datum` | دالة |
+| `بلوكفروست_ابي_كاردانو_سكريبتس_سكريبت_داتوم_كبور` | `blockfrost.api.cardano.scripts.script_datum_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_سكريبتس_سكريبت_ريديميرس` | `blockfrost.api.cardano.scripts.script_redeemers` | دالة |
+| `بلوكفروست_ابي_كاردانو_سكريبتس_سكريبت_كبور` | `blockfrost.api.cardano.scripts.script_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_سكريبتس_سكريبتس` | `blockfrost.api.cardano.scripts.scripts` | دالة |
+| `بلوكفروست_ابي_كاردانو_ليدجير_جينيسيس` | `blockfrost.api.cardano.ledger.genesis` | دالة |
+| `بلوكفروست_ابي_كاردانو_ميتاداتا_ميتاداتا_لابيل_جسون` | `blockfrost.api.cardano.metadata.metadata_label_json` | دالة |
+| `بلوكفروست_ابي_كاردانو_ميتاداتا_ميتاداتا_لابيل_كبور` | `blockfrost.api.cardano.metadata.metadata_label_cbor` | دالة |
+| `بلوكفروست_ابي_كاردانو_ميتاداتا_ميتاداتا_لابيلس` | `blockfrost.api.cardano.metadata.metadata_labels` | دالة |
+| `بلوكفروست_ابي_كاردانو_ميمبول_ميمبول` | `blockfrost.api.cardano.mempool.mempool` | دالة |
+| `بلوكفروست_ابي_كاردانو_ميمبول_ميمبول_ادريس` | `blockfrost.api.cardano.mempool.mempool_address` | دالة |
+| `بلوكفروست_ابي_كاردانو_ميمبول_ميمبول_تكس` | `blockfrost.api.cardano.mempool.mempool_tx` | دالة |
+| `بلوكفروست_ابي_كاردانو_نيتورك_نيتورك` | `blockfrost.api.cardano.network.network` | دالة |
+| `بلوكفروست_ابي_كاردانو_نيتورك_نيتورك_يراس` | `blockfrost.api.cardano.network.network_eras` | دالة |
+| `بلوكفروست_ابي_كاردانو_وتيلس_وتيلس_ادريسيس_كسبوب` | `blockfrost.api.cardano.utils.utils_addresses_xpub` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتش` | `blockfrost.api.cardano.epochs.epoch` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتش_بروتوكول_باراميتيرس` | `blockfrost.api.cardano.epochs.epoch_protocol_parameters` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتش_بلوكس` | `blockfrost.api.cardano.epochs.epoch_blocks` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتش_بول_بلوكس` | `blockfrost.api.cardano.epochs.epoch_pool_blocks` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتش_بول_ستاكيس` | `blockfrost.api.cardano.epochs.epoch_pool_stakes` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتش_ستاكيس` | `blockfrost.api.cardano.epochs.epoch_stakes` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتش_لاتيست` | `blockfrost.api.cardano.epochs.epoch_latest` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتش_لاتيست_باراميتيرس` | `blockfrost.api.cardano.epochs.epoch_latest_parameters` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتشس_التالي` | `blockfrost.api.cardano.epochs.epochs_next` | دالة |
+| `بلوكفروست_ابي_كاردانو_يبوتشس_يبوتشس_بريفياوس` | `blockfrost.api.cardano.epochs.epochs_previous` | دالة |
+| `بلوكفروست_ابي_ميتريكس_ميتريكس` | `blockfrost.api.metrics.metrics` | دالة |
+| `بلوكفروست_ابي_ميتريكس_ميتريكس_يندبوينتس` | `blockfrost.api.metrics.metrics_endpoints` | دالة |
+| `بلوكفروست_ابي_نوتلينك_نوتلينك_ادريس` | `blockfrost.api.nutlink.nutlink_address` | دالة |
+| `بلوكفروست_ابي_نوتلينك_نوتلينك_ادريس_تيكير` | `blockfrost.api.nutlink.nutlink_address_ticker` | دالة |
+| `بلوكفروست_ابي_نوتلينك_نوتلينك_ادريس_تيكيرس` | `blockfrost.api.nutlink.nutlink_address_tickers` | دالة |
+| `بلوكفروست_ابي_نوتلينك_نوتلينك_تيكير` | `blockfrost.api.nutlink.nutlink_ticker` | دالة |
+| `بلوكفروست_ابي_هيلث_كلوك` | `blockfrost.api.health.clock` | دالة |
+| `بلوكفروست_ابي_هيلث_هيلث` | `blockfrost.api.health.health` | دالة |
+| `بلوكفروست_هيلبيرس_جلب_ونيكس_تيميستامب` | `blockfrost.helpers.get_unix_timestamp` | دالة |
+| `بلوكفروست_هيلبيرس_سيجناتور_فيريفيكاتيون_خطأ` | `blockfrost.helpers.SignatureVerificationError` | دالة |
+| `بلوكفروست_هيلبيرس_فيريفي_ويبهوك_سيجناتور` | `blockfrost.helpers.verify_webhook_signature` | دالة |
+| `بلوكفروست_وتيلس_ابي` | `blockfrost.utils.Api` | دالة |
+| `بلوكفروست_وتيلس_ابي_خطأ` | `blockfrost.utils.ApiError` | دالة |
+| `بلوكفروست_وتيلس_ابي_كويري_باراميتيرس` | `blockfrost.utils.Api.query_parameters` | دالة |
+| `بلوكفروست_وتيلس_ريكويست_غلاف` | `blockfrost.utils.request_wrapper` | دالة |
+| `بلوكفروست_وتيلس_سيمبل_ريكويست_غلاف` | `blockfrost.utils.simple_request_wrapper` | دالة |
+| `بلوكفروست_وتيلس_قائمة_ريكويست_غلاف` | `blockfrost.utils.list_request_wrapper` | دالة |
+| `بلوكفروست_وتيلس_كونفيرت_جسون_إلى_بانداس` | `blockfrost.utils.convert_json_to_pandas` | دالة |
+| `بلوكفروست_وتيلس_كونفيرت_جسون_إلى_وبجيكت` | `blockfrost.utils.convert_json_to_object` | دالة |
+| `بلوكفروست_وتيلس_ناميسباك` | `blockfrost.utils.Namespace` | دالة |
+| `بلوكفروست_وتيلس_ناميسباك_إلى_جسون` | `blockfrost.utils.Namespace.to_json` | دالة |
+| `بلوكفروست_وتيلس_ناميسباك_إلى_قاموس` | `blockfrost.utils.Namespace.to_dict` | دالة |
+| `بلوكفروست_يبفس_أضف_أضف` | `blockfrost.ipfs.add.add` | دالة |
+| `بلوكفروست_يبفس_بلوك_فروست_IPFS` | `blockfrost.ipfs.BlockFrostIPFS` | دالة |
+| `بلوكفروست_يبفس_بلوك_فروست_IPFS_أضف` | `blockfrost.ipfs.BlockFrostIPFS.add` | دالة |
+| `بلوكفروست_يبفس_بلوك_فروست_IPFS_بين_وبجيكت` | `blockfrost.ipfs.BlockFrostIPFS.pin_object` | دالة |
+| `بلوكفروست_يبفس_بلوك_فروست_IPFS_بينيد_قائمة` | `blockfrost.ipfs.BlockFrostIPFS.pined_list` | دالة |
+| `بلوكفروست_يبفس_بلوك_فروست_IPFS_بينيد_وبجيكت` | `blockfrost.ipfs.BlockFrostIPFS.pined_object` | دالة |
+| `بلوكفروست_يبفس_بلوك_فروست_IPFS_بينيد_وبجيكت_احذف` | `blockfrost.ipfs.BlockFrostIPFS.pined_object_remove` | دالة |
+| `بلوكفروست_يبفس_بلوك_فروست_IPFS_جاتيوي` | `blockfrost.ipfs.BlockFrostIPFS.gateway` | دالة |
+| `بلوكفروست_يبفس_بينس_بين_وبجيكت` | `blockfrost.ipfs.pins.pin_object` | دالة |
+| `بلوكفروست_يبفس_بينس_بينيد_قائمة` | `blockfrost.ipfs.pins.pined_list` | دالة |
+| `بلوكفروست_يبفس_بينس_بينيد_وبجيكت` | `blockfrost.ipfs.pins.pined_object` | دالة |
+| `بلوكفروست_يبفس_بينس_بينيد_وبجيكت_احذف` | `blockfrost.ipfs.pins.pined_object_remove` | دالة |
+| `بلوكفروست_يبفس_جاتيوي_جاتيوي` | `blockfrost.ipfs.gateway.gateway` | دالة |
+| `بلوكفروست_إعداد_USER_AGENT` | `blockfrost.config.USER_AGENT` | ثابت |
+| `بلوكفروست_إعداد_ادريس_GAP_LIMIT` | `blockfrost.config.ADDRESS_GAP_LIMIT` | ثابت |
+| `بلوكفروست_إعداد_افتراضي_API_فيرسيون` | `blockfrost.config.DEFAULT_API_VERSION` | ثابت |
+| `بلوكفروست_إعداد_افتراضي_ORDER` | `blockfrost.config.DEFAULT_ORDER` | ثابت |
+| `بلوكفروست_إعداد_افتراضي_باجيناتيون_PAGE_COUNT` | `blockfrost.config.DEFAULT_PAGINATION_PAGE_COUNT` | ثابت |
+| `بلوكفروست_إعداد_افتراضي_باجيناتيون_PAGE_ITEMS_COUNT` | `blockfrost.config.DEFAULT_PAGINATION_PAGE_ITEMS_COUNT` | ثابت |
+| `بلوكفروست_ابي_افتراضي_API_فيرسيون` | `blockfrost.api.DEFAULT_API_VERSION` | ثابت |
+| `بلوكفروست_وتيلس_USER_AGENT` | `blockfrost.utils.USER_AGENT` | ثابت |
+| `بلوكفروست_وتيلس_افتراضي_API_فيرسيون` | `blockfrost.utils.DEFAULT_API_VERSION` | ثابت |
+| `بلوكفروست_وتيلس_افتراضي_باجيناتيون_PAGE_ITEMS_COUNT` | `blockfrost.utils.DEFAULT_PAGINATION_PAGE_ITEMS_COUNT` | ثابت |
+| `بلوكفروست_يبفس_افتراضي_API_فيرسيون` | `blockfrost.ipfs.DEFAULT_API_VERSION` | ثابت |

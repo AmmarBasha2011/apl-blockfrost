@@ -1,0 +1,20 @@
+{
+  "name": "blockfrost",
+  "package": "blockfrost-python",
+  "version": "1.0.0",
+  "title": "مكتبة blockfrost للغة APL",
+  "description": "مكتبة blockfrost للغة APL. كلمات عربية للغة APL تلف حزمة blockfrost.",
+  "entry": "blockfrost_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "blockfrost-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "blockfrost"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-blockfrost"
+}
